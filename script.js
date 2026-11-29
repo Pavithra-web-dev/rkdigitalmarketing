@@ -23,15 +23,12 @@
   });
 
   // "Get a quote" pre-selects the service in the form
-  var map = { 'Social': 'Social Media Management', 'SEO': 'Search Engine Optimisation', 'Static': 'Static Website', 'Dynamic': 'Dynamic Website' };
   var service = document.getElementById('service');
   var msg = document.querySelector('[name="msg"]');
-  document.querySelectorAll('[data-plan]').forEach(function (a) {
+  document.querySelectorAll('[data-service]').forEach(function (a) {
     a.addEventListener('click', function () {
-      var plan = a.dataset.plan;
-      var key = Object.keys(map).find(function (k) { return plan.indexOf(k) === 0; });
-      service.value = key ? map[key] : 'A combined package';
-      if (!msg.value) msg.value = 'Interested in: ' + plan;
+      if (service && a.dataset.service) service.value = a.dataset.service;
+      if (msg && a.dataset.plan) msg.value = 'Interested in: ' + a.dataset.plan;
     });
   });
 
