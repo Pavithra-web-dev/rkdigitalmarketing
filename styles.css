@@ -598,3 +598,31 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .cta-box .label{padding-top:0}
 @media (max-width:1000px){.pgrid{grid-template-columns:1fr}}
 @media (max-width:760px){.prose{font-size:17px}.cmp{font-size:13px}.cmp th,.cmp td{padding:9px 8px}}
+
+/* ===================== leads: topbar, audit, mobile bar ===================== */
+.topbar{background:var(--y);color:var(--ink);font-size:14px}
+.topbar__in{display:flex;justify-content:center;align-items:center;gap:16px;padding:9px 0;text-align:center;flex-wrap:wrap}
+.topbar a{font-weight:800;border-bottom:2px solid var(--ink);white-space:nowrap}
+.audit{background:var(--y)}
+.audit__in{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.audit h2{font:800 clamp(38px,5vw,64px)/1 var(--f-head);letter-spacing:-.03em;margin:16px 0 18px}
+.audit__lead{font-size:19px;max-width:520px}
+.audit__list{display:grid;gap:10px;margin-top:24px}
+.audit__list li{font-weight:700;padding-left:30px;position:relative}
+.audit__list li::before{content:"";position:absolute;left:0;top:3px;width:20px;height:20px;border-radius:50%;background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.3l2.6 2.5L12 5.5' fill='none' stroke='%23ffd60a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/13px no-repeat}
+.form--audit{box-shadow:12px 12px 0 var(--ink)}
+.mbar{display:none}
+@media (max-width:1000px){.audit__in{grid-template-columns:1fr;gap:32px}}
+@media (max-width:760px){
+  .topbar{font-size:12.5px}
+  .topbar__in{gap:6px;padding:8px 0}
+  .mbar{display:grid;grid-template-columns:1fr 1fr 1.2fr;position:fixed;left:0;right:0;bottom:0;z-index:70;background:var(--ink);border-top:1px solid var(--line);padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:8px}
+  .mbar a{display:flex;align-items:center;justify-content:center;gap:7px;color:var(--paper);font-weight:700;font-size:14px;padding:11px 6px;border-radius:12px;background:var(--ink-2);border:1px solid var(--line)}
+  .mbar .mbar__y{background:var(--y);color:var(--ink);border-color:var(--y)}
+  .wa{display:none}
+  body{padding-bottom:72px}
+  .form--audit{box-shadow:8px 8px 0 var(--ink)}
+}
+.topbar em{font-style:normal}
+.tb-short{display:none}
+@media (max-width:760px){.tb-long{display:none}.tb-short{display:inline}}
