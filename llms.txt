@@ -26,6 +26,9 @@ Key facts:
 - Dynamic websites (CMS + admin panel): up to 8, 10 or 15 pages
 - Combined: Digital Launch, Digital Growth, Complete Digital Dominance
 
+## Guides
+- [Static vs dynamic website: which one does your business need?](https://rkdigitalmarketing.co.in/blog/static-vs-dynamic-website/): Choose a static website if your content rarely changes and you want a fast, credible online presence with contact forms and WhatsApp. Choose a dynamic website if you publish blogs or news, need user logins, or want your team to update pages themselves through an admin panel without calling a developer.
+
 ## FAQ
 - What does RK Digital Marketing do? RK Digital Marketing is a digital marketing agency based in Tamil Nadu, India. We offer social media management, search engine optimisation (SEO), static and dynamic website development, Meta Ads management and website maintenance, either as single services or combined growth packages.
 - How do I get a quote? Message us on WhatsApp at +91 99520 60354 or use the enquiry form on this site. Tell us about your business and goals, and we will recommend a package and send a detailed quote.

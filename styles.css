@@ -566,3 +566,35 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 @media (max-width:1000px){.steps-wrap .comet{display:none}}
 .btn--line{background:transparent;color:var(--ink);border-color:var(--ink)}
 .btn--line:hover{background:var(--ink);color:var(--y);box-shadow:none}
+
+/* ===================== blog ===================== */
+.wrap--narrow{width:min(820px,100% - 40px)}
+.link-y{color:var(--y);font-weight:700}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pcard{background:var(--ink-2);border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:12px;color:var(--paper);transition:transform .3s,border-color .3s}
+.pcard:hover{transform:translateY(-6px);border-color:var(--y)}
+.pcard__meta{font:500 12px var(--f-mono);text-transform:uppercase;letter-spacing:.06em;color:var(--y)}
+.pcard h3{font:700 24px/1.15 var(--f-head);letter-spacing:-.02em}
+.pcard p{color:#bdbab2;font-size:15px}
+.pcard b{margin-top:auto;color:var(--y)}
+.pgrid--light .pcard{background:#fff;color:var(--ink);border-color:var(--line-d)}
+.pgrid--light .pcard p{color:#4a4945}
+.pgrid--light .pcard__meta,.pgrid--light .pcard b{color:#8a6a00}
+.prose{font-size:18px;line-height:1.75}
+.prose h2{font:800 clamp(26px,3vw,36px)/1.15 var(--f-head);letter-spacing:-.02em;margin:48px 0 16px}
+.prose p{margin-bottom:18px;color:#2f2e2b}
+.prose ol,.prose ul{margin:0 0 18px 22px;list-style:revert}
+.prose li{margin-bottom:10px}
+.prose a{text-decoration:underline;text-decoration-color:var(--y-deep);text-decoration-thickness:2px;text-underline-offset:3px}
+.answer--inline{transform:none;box-shadow:8px 8px 0 var(--ink);margin-bottom:12px}
+.answer--inline p:last-child{margin:0;color:var(--ink)}
+.cmp{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0 18px;background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line-d)}
+.cmp th,.cmp td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line-d)}
+.cmp thead th{background:var(--ink);color:var(--y);font-family:var(--f-head)}
+.cmp td:first-child{font-weight:700}
+.cta-box{background:var(--y);border-radius:22px;padding:30px;margin-top:48px}
+.cta-box h3{font:800 28px var(--f-head);margin:6px 0 8px}
+.cta-box p{color:var(--ink)}
+.cta-box .label{padding-top:0}
+@media (max-width:1000px){.pgrid{grid-template-columns:1fr}}
+@media (max-width:760px){.prose{font-size:17px}.cmp{font-size:13px}.cmp th,.cmp td{padding:9px 8px}}
