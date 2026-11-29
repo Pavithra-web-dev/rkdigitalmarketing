@@ -64,5 +64,14 @@
     els.forEach(function (el) { el.classList.add('in'); });
   }
 
+  // process timeline: draw the line and pop the steps when it scrolls into view
+  document.querySelectorAll('.steps').forEach(function (el) {
+    if (!('IntersectionObserver' in window)) { el.classList.add('in'); return; }
+    var so = new IntersectionObserver(function (en) {
+      if (en[0].isIntersecting) { el.classList.add('in'); so.disconnect(); }
+    }, { threshold: 0.3 });
+    so.observe(el);
+  });
+
   document.getElementById('yr').textContent = new Date().getFullYear();
 })();
