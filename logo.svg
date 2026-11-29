@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="RK Digital Marketing">
+  <rect width="1024" height="1024" rx="230" fill="#111"/>
+  <g fill="none" stroke="#FFD60A" stroke-width="78" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M187 768V255h153a128 128 0 0 1 0 257H187"/>
+    <path d="M318 512l142 256"/>
+    <path d="M597 255v513"/>
+    <path d="M597 525L853 255"/>
+    <path d="M735 255h118v120"/>
+    <path d="M690 480l147 288"/>
+  </g>
+</svg>
