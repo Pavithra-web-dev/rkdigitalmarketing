@@ -626,3 +626,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .topbar em{font-style:normal}
 .tb-short{display:none}
 @media (max-width:760px){.tb-long{display:none}.tb-short{display:inline}}
+.areas{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.areas li{background:#fff;color:var(--ink);border:1.5px solid var(--ink);border-radius:999px;padding:8px 16px;font-weight:600;font-size:15px}
+.areas--links li{padding:0;background:var(--y)}
+.areas--links a{display:block;padding:8px 18px;font-weight:800}
