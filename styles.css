@@ -564,3 +564,5 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .steps-wrap .comet{position:absolute;top:-4px;left:0;width:90px;height:10px;border-radius:10px;background:linear-gradient(90deg,transparent,var(--y));opacity:0;pointer-events:none}
 .steps.in + .comet{animation:comet 4.5s 2s cubic-bezier(.45,0,.55,1) infinite}
 @media (max-width:1000px){.steps-wrap .comet{display:none}}
+.btn--line{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn--line:hover{background:var(--ink);color:var(--y);box-shadow:none}

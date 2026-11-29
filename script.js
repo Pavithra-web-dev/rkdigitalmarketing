@@ -32,21 +32,35 @@
     });
   });
 
-  // enquiry form -> WhatsApp
-  document.getElementById('enquiry').addEventListener('submit', function (e) {
-    e.preventDefault();
-    var f = e.target;
-    if (!f.name.value.trim()) { f.name.classList.add('err'); f.name.focus(); return; }
+  // enquiry form -> WhatsApp or email
+  var form = document.getElementById('enquiry');
+  function compose(f) {
+    if (!f.name.value.trim()) { f.name.classList.add('err'); f.name.focus(); return null; }
     f.name.classList.remove('err');
-    var lines = [
+    return [
       'Hi RK Digital Marketing,',
       'Name: ' + f.name.value.trim(),
       f.business.value.trim() ? 'Business: ' + f.business.value.trim() : '',
       'Interested in: ' + f.service.value,
       f.msg.value.trim() ? 'Details: ' + f.msg.value.trim() : ''
     ].filter(Boolean).join('\n');
-    window.open('https://wa.me/919952060354?text=' + encodeURIComponent(lines), '_blank', 'noopener');
-  });
+  }
+  if (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var text = compose(form);
+      if (text) window.open('https://wa.me/919952060354?text=' + encodeURIComponent(text), '_blank', 'noopener');
+    });
+    var mailBtn = document.getElementById('send-mail');
+    if (mailBtn && form.dataset.email) {
+      mailBtn.addEventListener('click', function () {
+        var text = compose(form);
+        if (!text) return;
+        var subject = 'Enquiry: ' + form.service.value + ' – ' + form.name.value.trim();
+        window.location.href = 'mailto:' + form.dataset.email + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(text);
+      });
+    }
+  }
 
   // reveal on scroll
   var els = document.querySelectorAll('.reveal');
