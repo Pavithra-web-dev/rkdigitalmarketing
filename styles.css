@@ -216,9 +216,9 @@ button,input,select,textarea{font:inherit;color:inherit}
 @media (max-width:760px){
   body{font-size:16px}
   .wrap{width:calc(100% - 32px)}
-  .nav__links{position:fixed;inset:72px 0 auto 0;background:var(--ink);flex-direction:column;gap:0;padding:8px 16px 20px;border-bottom:1px solid var(--line);transform:translateY(-120%);transition:transform .35s;margin:0}
+  .nav__links{position:fixed;inset:72px 0 auto 0;background:var(--ink);flex-direction:column;gap:0;padding:8px 16px 20px;border-bottom:1px solid var(--line);transform:translateY(-120%);visibility:hidden;pointer-events:none;transition:transform .35s,visibility 0s .35s;margin:0}
   .nav__links a{padding:14px 0;border-bottom:1px solid var(--line);opacity:1;font-size:18px}
-  .nav.open .nav__links{transform:none}
+  .nav.open .nav__links{transform:none;visibility:visible;pointer-events:auto;transition:transform .35s,visibility 0s}
   .nav__toggle{display:flex;margin-left:auto}
   .nav .btn--sm{display:none}
   .hero{padding:56px 0 56px}
@@ -630,3 +630,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 .areas li{background:#fff;color:var(--ink);border:1.5px solid var(--ink);border-radius:999px;padding:8px 16px;font-weight:600;font-size:15px}
 .areas--links li{padding:0;background:var(--y)}
 .areas--links a{display:block;padding:8px 18px;font-weight:800}
+
+/* stop sideways wobble on phones (tilted marquee is wider than the screen) */
+html,body{overflow-x:hidden}
+@supports (overflow:clip){html,body{overflow-x:clip}}
