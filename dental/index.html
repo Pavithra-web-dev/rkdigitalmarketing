@@ -136,6 +136,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 footer b{color:#fff;font-family:"Inter Tight",sans-serif;font-size:18px}
 @media(max-width:900px){.hero .wrap,.why .wrap,.free .wrap{grid-template-columns:minmax(0,1fr)}.scene{max-height:440px}.row{grid-template-columns:repeat(2,minmax(0,1fr))}.work,.price{grid-template-columns:minmax(0,1fr)}.price{max-width:520px}}
 @media(max-width:600px){.row,.extra,form{grid-template-columns:minmax(0,1fr)}}
+/* websites */
+.web{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:28px}
+.browser{width:100%;height:auto;display:block;filter:drop-shadow(0 10px 0 rgba(17,17,17,.08))}
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.checks li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start}
+.checks li::before{content:"";width:22px;height:22px;border-radius:50%;background:var(--y) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M6 11.5l3.2 3L16 7.5' fill='none' stroke='%23111' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/22px no-repeat;margin-top:2px}
+.checks b{display:block}
+.checks span{color:var(--mute);font-size:15px}
+.wprice{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:32px}
+@media(max-width:900px){.web{grid-template-columns:minmax(0,1fr)}.wprice{grid-template-columns:minmax(0,1fr);max-width:520px}}
 .float{animation:bob 5s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(-8px)}}
 </style>
@@ -149,7 +159,7 @@ footer b{color:#fff;font-family:"Inter Tight",sans-serif;font-size:18px}
       RK Digital Marketing
     </a>
     <nav class="links" aria-label="Main">
-      <a href="#services">Services</a><a href="#work">Work</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
+      <a href="#services">Services</a><a href="#websites">Websites</a><a href="#work">Work</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
       <a class="btn p" href="#free">Free ad sample</a>
     </nav>
   </div>
@@ -258,13 +268,55 @@ footer b{color:#fff;font-family:"Inter Tight",sans-serif;font-size:18px}
   </div>
 </section>
 
+<section class="band" id="websites">
+  <div class="wrap">
+    <h2>Dental websites that turn visitors into <em class="y" style="color:var(--ink);background:var(--y);padding:0 .15em;border-radius:6px">booked patients</em></h2>
+    <p class="lead">Your website is where every ad, Google search and referral ends up. If it's slow, dated or hard to book from, you pay for traffic that never becomes a patient.</p>
+    <div class="web">
+      <svg class="browser" viewBox="0 0 560 400" role="img" aria-label="Sample dental practice website on a laptop browser, with a hero, booking button and services">
+        <rect x="0" y="0" width="560" height="400" rx="18" fill="#111111"/>
+        <rect x="10" y="10" width="540" height="380" rx="12" fill="#ffffff"/>
+        <rect x="10" y="10" width="540" height="34" rx="12" fill="#eff0ea"/><rect x="10" y="30" width="540" height="14" fill="#eff0ea"/>
+        <circle cx="32" cy="27" r="5" fill="#d6d7d0"/><circle cx="50" cy="27" r="5" fill="#d6d7d0"/><circle cx="68" cy="27" r="5" fill="#d6d7d0"/>
+        <rect x="160" y="18" width="240" height="18" rx="9" fill="#ffffff"/><text x="280" y="31" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="10" fill="#6b6c66">brightsmiledental.com</text>
+        <text x="34" y="72" font-family="'Inter Tight',Arial,sans-serif" font-size="14" font-weight="800" fill="#111111">Bright Smile Dental</text>
+        <g font-family="Inter,Arial,sans-serif" font-size="10" fill="#55574f"><text x="300" y="71">New patients</text><text x="376" y="71">Services</text><text x="432" y="71">Reviews</text></g>
+        <rect x="480" y="58" width="56" height="20" rx="10" fill="#ffd60a"/><text x="508" y="72" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="9" font-weight="600" fill="#111111">Book</text>
+        <rect x="10" y="90" width="540" height="150" fill="#fff6cb"/>
+        <text x="34" y="128" font-family="'Inter Tight',Arial,sans-serif" font-size="24" font-weight="800" fill="#111111">Your family dentist</text>
+        <text x="34" y="156" font-family="'Inter Tight',Arial,sans-serif" font-size="24" font-weight="800" fill="#111111">in Round Rock, TX</text>
+        <text x="34" y="180" font-family="Inter,Arial,sans-serif" font-size="11" fill="#55574f">Gentle care, evening hours, most insurance accepted.</text>
+        <rect x="34" y="196" width="118" height="28" rx="14" fill="#111111"/><text x="93" y="214" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#ffd60a">Book online</text>
+        <text x="166" y="214" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" fill="#111111">★ 4.9 · 212 Google reviews</text>
+        <circle cx="440" cy="166" r="60" fill="#ffd60a"/>
+        <path d="M410 150c10-10 24-10 33 0 9-10 23-10 33 0 9 14 1 30-3 44-3 10-5 24-12 24s-7-20-18-20-10 20-18 20c-7 0-9-14-12-24-4-14-12-30-3-44z" fill="#fff"/>
+        <g font-family="Inter,Arial,sans-serif">
+          <rect x="34" y="258" width="150" height="110" rx="12" fill="#fafbf6" stroke="#e3e4dc"/><text x="48" y="284" font-size="12" font-weight="700" fill="#111111">Implants</text><rect x="48" y="294" width="110" height="6" rx="3" fill="#e3e4dc"/><rect x="48" y="306" width="90" height="6" rx="3" fill="#e3e4dc"/><text x="48" y="350" font-size="10" font-weight="600" fill="#111111">Learn more →</text>
+          <rect x="205" y="258" width="150" height="110" rx="12" fill="#fafbf6" stroke="#e3e4dc"/><text x="219" y="284" font-size="12" font-weight="700" fill="#111111">Invisalign</text><rect x="219" y="294" width="110" height="6" rx="3" fill="#e3e4dc"/><rect x="219" y="306" width="90" height="6" rx="3" fill="#e3e4dc"/><text x="219" y="350" font-size="10" font-weight="600" fill="#111111">Learn more →</text>
+          <rect x="376" y="258" width="150" height="110" rx="12" fill="#111111"/><text x="390" y="284" font-size="12" font-weight="700" fill="#ffd60a">Emergency</text><text x="390" y="304" font-size="10" fill="#d6d7d0">Same-day appointments</text><text x="390" y="350" font-size="10" font-weight="600" fill="#fff">Call now →</text>
+        </g>
+      </svg>
+      <ul class="checks">
+        <li><div><b>Online booking on every page</b><span>A clear "Book online" button, linked to your own booking system or a simple request form.</span></div></li>
+        <li><div><b>Fast and mobile-first</b><span>Most patients visit on a phone. Pages built to load in about 2 seconds.</span></div></li>
+        <li><div><b>A real "New patients" page</b><span>What to expect, insurance, offers and forms, so first-time visitors feel ready to book.</span></div></li>
+        <li><div><b>Service pages that rank</b><span>Implants, Invisalign, emergency and family dentistry pages written for local Google searches.</span></div></li>
+        <li><div><b>Reviews and trust up front</b><span>Your Google rating, team photos and doctor bios where patients look first.</span></div></li>
+        <li><div><b>You own it</b><span>Your domain, your files, your logins. Easy to update, no lock-in.</span></div></li>
+      </ul>
+    </div>
+    <div class="wprice" id="wprice"></div>
+    <p class="note" style="margin-top:14px">Website shown is concept work for a sample practice. Hosting and domain are billed at cost or kept on your existing provider.</p>
+  </div>
+</section>
+
 <section class="band" id="pricing" style="background:var(--soft)">
   <div class="wrap">
-    <h2>Simple packages, no long contracts</h2>
+    <h2>Ads and growth packages, no long contracts</h2>
     <p class="lead">Prices in USD. Your ad budget is paid directly to Meta from your own account, so you always stay in control.</p>
     <div class="price" id="price"></div>
     <div class="extra">
-      <div><b>New patient website</b><span>from $900</span><p>5–8 pages, mobile-first, online booking button, service pages for implants, Invisalign and emergency care.</p></div>
+      <div><b>Website care plan</b><span>$79/mo</span><p>Hosting management, updates, backups, monthly text and photo changes, and speed checks for your website.</p></div>
       <div><b>Local SEO</b><span>from $400/mo</span><p>Google Business Profile, review requests, "dentist near me" pages and a monthly ranking report.</p></div>
     </div>
   </div>
@@ -303,6 +355,7 @@ footer b{color:#fff;font-family:"Inter Tight",sans-serif;font-size:18px}
         <li>A custom sample ad made with your photos and branding</li>
         <li>A 2-minute video showing three quick wins for more new patients</li>
         <li>A look at what nearby competitors are advertising</li>
+        <li>Asking about a website? A free review of your current site instead</li>
       </ol>
       <p style="color:#b4b5ad">Usually ready within 2 business days.</p>
       <p style="color:#dcddd6">Prefer email? Write to me directly at <a href="mailto:rkdigitalmarketing06@gmail.com" style="color:#ffd60a;font-weight:600">rkdigitalmarketing06@gmail.com</a></p>
@@ -315,7 +368,7 @@ footer b{color:#fff;font-family:"Inter Tight",sans-serif;font-size:18px}
       <label>City and state<input id="f-city" name="city" placeholder="Austin, TX"></label>
       <label>Most interested in
         <select id="f-interest" name="interest">
-          <option>New patient ads</option><option>Videos and Reels</option><option>New website</option><option>Local SEO</option><option>Full growth package</option>
+          <option>New patient ads</option><option>New website or redesign</option><option>Videos and Reels</option><option>Local SEO</option><option>Full growth package</option>
         </select>
       </label>
       <label class="w">Anything else? (optional)<textarea id="f-msg" name="message" placeholder="e.g. We want more implant patients"></textarea></label>
@@ -358,12 +411,20 @@ const plans=[
  {n:"Full Practice Growth",a:"$1,600",u:"/month",d:"Ads, content and Google rankings together.",f:["Everything in New Patient Growth","Local SEO and Google Business Profile","Review request system","Monthly strategy call"],c:"Talk to me"}];
 document.getElementById('price').innerHTML=plans.map(p=>`<div class="plan${p.hot?' hot':''}">${p.hot?'<span class="tag">Most popular</span>':''}<h3>${p.n}</h3><p class="note" style="margin:0">${p.d}</p><div class="amt">${p.a} <small>${p.u}</small></div><ul>${p.f.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn ${p.hot?'p':'s'}" href="#free">${p.c}</a></div>`).join('');
 
+const wplans=[
+ {n:"Starter Website",a:"$900",u:"one-time",d:"For new or small practices.",f:["5 pages: home, new patients, services, about, contact","Mobile-first design in your brand","Online booking button and contact form","Google Business Profile link-up","Live in about 2 weeks"],c:"Get a free website review"},
+ {n:"Practice Website",a:"$1,500",u:"one-time",d:"The full new-patient website.",f:["Up to 10 pages incl. separate service pages","Implants, Invisalign, emergency pages written for local search","Reviews, team and doctor bio sections","Basic on-page SEO and speed setup","Analytics and lead tracking"],c:"Get a free website review",hot:1},
+ {n:"Website + Local SEO",a:"$2,200",u:"one-time",d:"New site plus 3 months of local SEO.",f:["Everything in Practice Website","3 months of Local SEO included","Google Business Profile optimisation","Review request system","Monthly ranking report"],c:"Talk to me"}];
+document.getElementById('wprice').innerHTML=wplans.map(p=>`<div class="plan${p.hot?' hot':''}">${p.hot?'<span class="tag">Most chosen</span>':''}<h3>${p.n}</h3><p class="note" style="margin:0">${p.d}</p><div class="amt">${p.a} <small>${p.u}</small></div><ul>${p.f.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn ${p.hot?'p':'s'}" href="#free">${p.c}</a></div>`).join('');
+
 const faqs=[
  ["How much should we spend on ads?","Most independent practices start with $600 to $1,500 a month of ad budget, paid directly to Meta from your own account. We adjust it once we see your cost per new patient."],
  ["How soon will we see new patients?","Ads usually go live within 7 days of your approval, and leads can start in the first week. SEO is slower and normally takes 3 to 6 months to build."],
  ["Do we need to sign a long contract?","No. Monthly packages are month-to-month. The Ads Launch is a one-time project."],
  ["Is this HIPAA-friendly?","Ads never use patient photos or reviews without your written patient consent, and tracking pixels stay off pages where patients enter health details. Bookings go through your own booking system."],
  ["You're not based in the US. How does that work?","Everything is done online. I work during your morning hours, reply quickly by email, hold calls on video, and send a weekly report so you always know what's happening."],
+ ["Can you redesign our current website?","Yes. I can rebuild your current site with a faster, modern design and keep your domain, your content and your Google rankings. I'll review your current site for free first and tell you what's worth keeping."],
+ ["Who hosts the website?","You choose. I can set it up on your current hosting, or on fast, low-cost hosting in your name. You always own the domain and the files."],
  ["What do you need from us?","Access to your Facebook page and ad account, a few photos or short clips of your team and office, and your approval on each ad before it runs."]];
 document.getElementById('faqs').innerHTML=faqs.map((q,i)=>`<details${i===0?' open':''}><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
 
