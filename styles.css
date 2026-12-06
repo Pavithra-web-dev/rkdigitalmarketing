@@ -634,3 +634,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 /* stop sideways wobble on phones (tilted marquee is wider than the screen) */
 html,body{overflow-x:hidden}
 @supports (overflow:clip){html,body{overflow-x:clip}}
+
+/* article tables: readable rows */
+.prose table{width:100%;border-collapse:collapse;margin:18px 0;font-size:.95em}
+.prose th,.prose td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid rgba(0,0,0,.12)}
+.prose thead th{border-bottom:2px solid var(--ink)}
